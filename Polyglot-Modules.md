@@ -1,4 +1,4 @@
-# 🧩 Polyglot Modules — The Art of Choosing the Right Tool for the Right Job
+# 🧩 The Art of Choosing the Right Tool for the Right Job
 
 > *"A true craftsman chooses the right tool for the right task. Kallipolis ZK embodies this philosophy across 9 programming languages."*
 
