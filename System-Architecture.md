@@ -1,4 +1,4 @@
-# 🏛️ Architecture — The Ideal City of Zero-Knowledge Security
+# 🏛️ The Ideal City of Zero-Knowledge Security
 
 Kallipolis ZK is built as an **Edge-First, Event-Driven, Actor-Based** architecture designed to protect Polygon AggLayer from MEV attacks, bridge exploits, and smart contract vulnerabilities — with **<0.05ms P99 firewall latency**, **800+ tx/s MEV detection throughput**, and **100% formal verification coverage**.
 
