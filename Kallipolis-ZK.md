@@ -1,7 +1,5 @@
-# 🏛️ Kallipolis ZK
-## The Ideal City of Zero-Knowledge Security for Polygon AggLayer
+# 🏛️ The Ideal City of Zero-Knowledge Security for Polygon AggLayer
 
----
 
 ## 📜 The Story Behind the Ideal City
 
