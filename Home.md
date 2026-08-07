@@ -1,5 +1,5 @@
 # 🏛️ The Ideal City of Zero-Knowledge Security for Polygon AggLayer
-<img width="1600" height="600" alt="Kallipolis ZK_Vector_Logo_Pack_v4 (1)" src="https://github.com/user-attachments/assets/bc0588fa-0235-458c-8c2f-3f8d04aceafc" />
+<img width="1600" height="600" alt="Kallipolis ZK_Vector_Logo_Pack_v4 (1)" src="https://github.com/user-attachments/assets/4dd27eb4-5c71-4742-b669-a3c2341c9204" />
 ## 📜 The Story Behind the Ideal City
 
 > *In 2024, a single bridge exploit drained $1.4 billion from a cross-chain protocol. In 2025, MEV bots extracted over $2 billion from retail traders. In 2026, the industry realized that security cannot be an afterthought — it must be the foundation.*
